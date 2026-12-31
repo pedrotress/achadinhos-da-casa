@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://pedrotress.github.io/achadinhos-da-casa/sitemap.xml
+Sitemap: https://casa.profjoaopedro.com.br/sitemap.xml
